@@ -1,1 +1,1 @@
-Welcome to the FCS-backend wiki!
+- [ERD 자료](https://drive.google.com/file/d/1qgwIti2AovUA_WCTS8SHeaIm7Bx6eEnF/view?usp=sharing)
